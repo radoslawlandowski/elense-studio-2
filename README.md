@@ -1,76 +1,45 @@
-# Elense Studio Portfolio
+# Elense Studio — strona firmy
 
-Statyczna strona portfolio hostowana na GitHub Pages, zbudowana przy użyciu silnika Jekyll z motywem **Slate** i niestandardowym, nowoczesnym designem.
+Landing page firmy programistycznej Elense Studio pod adresem https://elensestudio.com.
 
-## Funkcje
-- **Nowoczesny UI**: Ciemny motyw (Slate) z autorskimi komponentami CSS.
-- **Responsywność**: Strona w pełni dostosowana do urządzeń mobilnych.
-- **Dynamiczne Kolekcje**: Łatwe zarządzanie projektami w trzech kategoriach.
+Czysty HTML i CSS, bez frameworka i bez kroku budowania. Wszystko, co trafia na serwer, leży w `public/`.
 
-## Struktura Strony
-- **Software**: `_software/`
-- **Engineering**: `_engineering/`
-- **Leathercraft**: `_leathercraft/`
+## Struktura
 
-## Jak dodawać nowe elementy do portfolio?
+| Plik | Co zawiera |
+|---|---|
+| `public/index.html` | Treść strony (sekcje: hero, usługi, dlaczego Elense, jak pracujemy, technologie, kontakt) |
+| `public/styles.css` | Wygląd strony; kolory i fonty marki są w bloku `:root` na początku pliku |
+| `public/404.html` | Strona „nie znaleziono” |
+| `public/_headers` | Nagłówki bezpieczeństwa i cache dla Cloudflare Pages |
+| `public/assets/` | Znak (liść z ukośnikiem, SVG), favicony, obrazek do udostępniania linku (og-image) |
 
-Silnik Jekyll używa tzw. "Collections". Aby dodać nową pracę, stwórz nowy plik Markdown (`.md`) w odpowiednim folderze:
+E-mail kontaktowy (`kontakt@elensestudio.com`) występuje w `index.html` w trzech miejscach oraz w danych `application/ld+json` w nagłówku.
 
-1. **Software**: Dodaj plik do folderu `_software/`
-2. **Engineering**: Dodaj plik do folderu `_engineering/`
-3. **Leathercraft**: Dodaj plik do folderu `_leathercraft/`
+## Podgląd lokalny
 
-### Format pliku (np. `_software/moj-projekt.md`):
-
-```markdown
----
-title: Nazwa Mojego Projektu
-layout: post
----
-Tutaj wpisz opis projektu. Możesz używać Markdown, dodawać linki i obrazki.
+```bash
+python3 -m http.server 8765 --directory public
 ```
 
-## Uruchamianie lokalne
+Strona: http://127.0.0.1:8765
 
-Aby uruchomić stronę lokalnie i widzieć zmiany w czasie rzeczywistym:
+## Wdrożenie
 
-1. Upewnij się, że masz zainstalowane Ruby (zalecane 3.0+ lub systemowe macOS).
-2. Zainstaluj Bundler:
-   ```bash
-   gem install bundler
-   ```
-3. Zainstaluj zależności:
-   ```bash
-   bundle install
-   ```
-4. Uruchom serwer Jekyll:
-   ```bash
-   bundle exec jekyll serve
-   ```
+Push na gałąź `main` uruchamia GitHub Actions (`.github/workflows/deploy.yml`), które wgrywają `public/` do projektu Cloudflare Pages `elense-studio`. Przy pierwszym uruchomieniu workflow sam zakłada ten projekt.
 
-Strona będzie dostępna pod adresem: `http://localhost:4000`
+Wymagane sekrety repozytorium (**Settings → Secrets and variables → Actions**):
 
----
+- `CLOUDFLARE_API_TOKEN` — token API z uprawnieniem **Account → Cloudflare Pages → Edit**,
+- `CLOUDFLARE_ACCOUNT_ID` — identyfikator konta Cloudflare (panel Cloudflare, strona konta).
 
-## Deployment na AWS S3
+## Domena
 
-Projekt jest skonfigurowany do automatycznego wdrażania na AWS S3 za pomocą GitHub Actions.
+- Domena `elensestudio.com` jest zarejestrowana w OVH.
+- DNS obsługuje Cloudflare: w OVH ustawione są serwery nazw Cloudflare.
+- Poczta zostaje w OVH: rekordy MX (`mx1/mx2/mx3.mail.ovh.net`) i SPF są przepisane do strefy w Cloudflare.
+- W projekcie Pages podpięte są domeny `elensestudio.com` i `www.elensestudio.com`. Certyfikaty HTTPS wystawia Cloudflare automatycznie.
 
-1. **Konfiguracja AWS**:
-   - Utwórz bucket w S3 skonfigurowany pod hosting statycznej strony.
-   - Upewnij się, że masz użytkownika IAM z uprawnieniami do zapisu w tym buckecie.
+## Marka
 
-2. **Sekrety GitHub**:
-   W ustawieniach repozytorium (**Settings > Secrets and variables > Actions**) dodaj następujące sekrety:
-   - `AWS_ACCESS_KEY_ID`: Twój klucz dostępu AWS.
-   - `AWS_SECRET_ACCESS_KEY`: Twój tajny klucz dostępu AWS.
-   - `AWS_REGION`: Region Twojego bucketa (np. `eu-central-1`).
-   - `AWS_S3_BUCKET`: Nazwa Twojego bucketa S3.
-   - `CLOUDFRONT_DISTRIBUTION_ID`: ID Twojej dystrybucji CloudFront (wymagane do odświeżenia cache'u).
-
-3. **Push do repozytorium**:
-   Po przesłaniu zmian na gałąź `main`, GitHub Actions automatycznie zbuduje stronę i zsynchronizuje ją z bucketem S3.
-
-4. **Własna domena (`elensestudio.com`)**:
-   - Skonfiguruj CloudFront lub Route 53, aby wskazywały na Twój bucket S3.
-   - Pamiętaj, aby zaktualizować `url` w pliku `_config.yml` na właściwy adres Twojej strony.
+Kierunek „Las”: głęboka zieleń `#146B4A`, ciemny las `#0F2A20`, szałwia `#E8EFE9`, mięta `#8FE3B5`, piasek `#F1D49A`. Nagłówki szeryfowe, tekst bezszeryfowy (fonty systemowe). Znak to liść przecięty ukośnikiem jak w kodzie (`public/assets/elense-mark.svg`); wersja na ciemne tło to `elense-mark-light.svg`.
