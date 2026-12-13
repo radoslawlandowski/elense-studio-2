@@ -691,6 +691,43 @@ h1 {
   font-size: 1rem;
 }
 
+.store-apps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  margin-top: 32px;
+}
+
+.store-app-name {
+  margin-bottom: 10px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.store-badges a {
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.store-badges a:hover {
+  transform: translateY(-1px);
+}
+
+.store-badges img {
+  width: auto;
+  height: 40px;
+}
+
 .browser {
   margin: 56px 0 0;
   overflow: hidden;
