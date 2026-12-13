@@ -8,11 +8,13 @@ Czysty HTML i CSS, bez frameworka i bez kroku budowania. Wszystko, co trafia na 
 
 | Plik | Co zawiera |
 |---|---|
-| `public/index.html` | Treść strony (sekcje: hero, usługi, dlaczego Elense, jak pracujemy, technologie, kontakt) |
+| `public/index.html` | Treść strony (sekcje: hero, usługi, projekty, dlaczego Elense, jak pracujemy, technologie, kontakt) |
+| `public/projekty/*/index.html` | Strony projektów: ChcePrawko i Robimy Serwisy (adresy `/projekty/chceprawko/`, `/projekty/robimy-serwisy/`) |
 | `public/styles.css` | Wygląd strony; kolory i fonty marki są w bloku `:root` na początku pliku |
 | `public/404.html` | Strona „nie znaleziono” |
 | `public/_headers` | Nagłówki bezpieczeństwa i cache dla Cloudflare Pages |
-| `public/assets/` | Znak (liść z ukośnikiem, SVG), favicony, obrazek do udostępniania linku (og-image) |
+| `public/assets/` | Znak (retro komputer, SVG), favicony, obrazek do udostępniania linku (og-image) |
+| `public/assets/projekty/` | Screenshoty projektów w WebP (600 px szerokości dla telefonu, 1440 px dla strony www) |
 
 E-mail kontaktowy (`kontakt@elensestudio.com`) występuje w `index.html` w trzech miejscach oraz w danych `application/ld+json` w nagłówku.
 
@@ -42,4 +44,8 @@ Wymagane sekrety repozytorium (**Settings → Secrets and variables → Actions*
 
 ## Marka
 
-Kierunek „Las”: głęboka zieleń `#146B4A`, ciemny las `#0F2A20`, szałwia `#E8EFE9`, mięta `#8FE3B5`, piasek `#F1D49A`. Nagłówki szeryfowe, tekst bezszeryfowy (fonty systemowe). Znak to liść przecięty ukośnikiem jak w kodzie (`public/assets/elense-mark.svg`); wersja na ciemne tło to `elense-mark-light.svg`.
+Kierunek „Las”: głęboka zieleń `#146B4A`, ciemny las `#0F2A20`, szałwia `#E8EFE9`, mięta `#8FE3B5`, piasek `#F1D49A`. Nagłówki szeryfowe, tekst bezszeryfowy (fonty systemowe). Znak to retro komputer: beżowy monitor kineskopowy ze znakiem zachęty `>_` i klawiatura (`public/assets/elense-mark.svg`); wersja na ciemne tło to `elense-mark-light.svg`, a favicon (`favicon.svg`) to ten sam komputer na zielonym kwadracie.
+
+## Projekty
+
+Screenshoty telefonów pochodzą z materiałów do App Store w repozytoriach projektów (`apps/mobile/store/*/screenshots-ios/iphone/` w ChcePrawko, `mobile/store/screenshots-ios/iphone/` w Robimy Serwisy), przeskalowane do 600 px szerokości. Zrzuty stron www to `chceprawko.com` i `robimyserwisy.pl` w oknie 1440 px. Nowy projekt: skopiuj jeden z katalogów `public/projekty/`, dodaj kartę w sekcji `#projekty` w `index.html` i adres w `sitemap.xml`.
