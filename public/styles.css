@@ -459,35 +459,6 @@ h1 {
   font-size: 0.9875rem;
 }
 
-.tech {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: center;
-}
-
-.tech .section-head {
-  margin-bottom: 0;
-}
-
-.tech-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tech-list li {
-  padding: 10px 18px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--btn-radius);
-  font-family: var(--font-mono);
-  font-size: 0.9375rem;
-}
-
 /* Phone screenshot frame */
 .phone {
   overflow: hidden;
@@ -942,11 +913,6 @@ h1 {
   }
 
   .principles {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-
-  .tech {
     grid-template-columns: 1fr;
     gap: 32px;
   }

@@ -8,7 +8,7 @@ Czysty HTML i CSS, bez frameworka i bez kroku budowania. Wszystko, co trafia na 
 
 | Plik | Co zawiera |
 |---|---|
-| `public/index.html` | Treść strony (sekcje: hero, usługi, projekty, dlaczego ja, jak pracuję, technologie, kontakt). Teksty w pierwszej osobie: jednoosobowa firma, właściciel przedstawia się jako Radek |
+| `public/index.html` | Treść strony (sekcje: hero, usługi, projekty, dlaczego ja, jak pracuję, kontakt). Teksty w pierwszej osobie: jednoosobowa firma, właściciel przedstawia się jako Radek |
 | `public/projekty/*/index.html` | Strony projektów: ChcePrawko i Robimy Serwisy (adresy `/projekty/chceprawko/`, `/projekty/robimy-serwisy/`) |
 | `public/styles.css` | Wygląd strony; kolory i fonty marki są w bloku `:root` na początku pliku |
 | `public/404.html` | Strona „nie znaleziono” |
