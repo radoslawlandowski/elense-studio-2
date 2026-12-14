@@ -46,7 +46,7 @@ Wymagane sekrety repozytorium (**Settings → Secrets and variables → Actions*
 
 Kierunek „Las”: głęboka zieleń `#146B4A`, ciemny las `#0F2A20`, szałwia `#E8EFE9`, mięta `#8FE3B5`, piasek `#F1D49A`. Nagłówki szeryfowe, tekst bezszeryfowy (fonty systemowe). Znak to retro komputer: beżowy monitor kineskopowy ze znakiem zachęty `>_` i klawiatura (`public/assets/elense-mark.svg`); wersja na ciemne tło to `elense-mark-light.svg`, a favicon (`favicon.svg`) to ten sam komputer na zielonym kwadracie.
 
-Pliki w `public/assets/` są trzymane w pamięci podręcznej (przeglądarki i Cloudflare) przez godzinę. Po podmianie znaku, favicony albo og-image zwiększ numer `?v=` w odwołaniach na wszystkich stronach (np. `?v=2` → `?v=3`), żeby nowa wersja pokazała się od razu.
+Pliki w `public/assets/` są trzymane w pamięci podręcznej (przeglądarki i Cloudflare) przez godzinę. Po podmianie znaku, favicony albo og-image zwiększ numer `?v=` w odwołaniach na wszystkich stronach (np. `?v=2` → `?v=3`), żeby nowa wersja pokazała się od razu. To samo dotyczy `styles.css`: Cloudflare każe przeglądarkom trzymać go do 4 godzin, więc po zmianie stylów zwiększ numer w `/styles.css?v=`.
 
 ## Projekty
 
