@@ -354,10 +354,19 @@ h1 {
   font-size: 1.125rem;
 }
 
+/* Five services: two wide cards on top, three below. */
 .cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 20px;
+}
+
+.cards .card {
+  grid-column: span 2;
+}
+
+.cards .card:nth-child(-n+2) {
+  grid-column: span 3;
 }
 
 .card {
@@ -921,6 +930,15 @@ h1 {
   .cards,
   .steps {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards .card,
+  .cards .card:nth-child(-n+2) {
+    grid-column: auto;
+  }
+
+  .cards .card:first-child {
+    grid-column: 1 / -1;
   }
 
   .principles {
