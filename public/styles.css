@@ -1048,3 +1048,17 @@ h1 {
     transition: none !important;
   }
 }
+
+.footnotes {
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+  max-width: 760px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.footnotes li + li {
+  margin-top: 4px;
+}
