@@ -2,14 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elensestudio.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://elensestudio.com/uslugi/systemy-dla-firm/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://elensestudio.com/uslugi/aplikacje-mobilne/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://elensestudio.com/uslugi/strony-internetowe/</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://elensestudio.com/projekty/chceprawko/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://elensestudio.com/projekty/robimy-serwisy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>
