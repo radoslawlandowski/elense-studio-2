@@ -16,7 +16,7 @@ Czysty HTML i CSS, bez frameworka i bez kroku budowania. Wszystko, co trafia na 
 | `public/assets/` | Znak (retro komputer, SVG), favicony, obrazek do udostępniania linku (og-image) |
 | `public/assets/projekty/` | Screenshoty projektów w WebP (600 px szerokości dla telefonu, 1440 px dla strony www) |
 
-E-mail kontaktowy (`kontakt@elensestudio.com`) występuje w `index.html` w trzech miejscach oraz w danych `application/ld+json` w nagłówku.
+E-mail kontaktowy (`radek@elensestudio.com`) występuje na każdej stronie (przycisk w sekcji kontaktu i stopka), w FAQ na stronie głównej oraz w danych `application/ld+json` w `index.html`.
 
 ## Podgląd lokalny
 
