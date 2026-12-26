@@ -9,7 +9,7 @@ Czysty HTML i CSS, bez frameworka i bez kroku budowania. Wszystko, co trafia na 
 | Plik | Co zawiera |
 |---|---|
 | `public/index.html` | Treść strony (sekcje: hero, usługi, projekty, dlaczego ja, jak pracuję, kontakt). Teksty w pierwszej osobie: jednoosobowa firma, właściciel przedstawia się jako Radek. Strona jest dla klientów: prostym językiem, bez technicznych słów i list technologii; w hero karta „Twój projekt” z przykładowym planem zamiast kodu. SEO: pozycjonowanie jako firma programistyczna z Gdańska (systemy dla firm), obszar działania Gdańsk, Gdynia, Sopot; dane strukturalne `ProfessionalService` w `index.html` |
-| `public/projekty/*/index.html` | Strony projektów: ChcePrawko i Robimy Serwisy (adresy `/projekty/chceprawko/`, `/projekty/robimy-serwisy/`) |
+| `public/projekty/*/index.html` | Strony projektów: ChcePrawko, Robimy Serwisy i TuZajęcia (adresy `/projekty/chceprawko/`, `/projekty/robimy-serwisy/`, `/projekty/tu-zajecia/`) |
 | `public/styles.css` | Wygląd strony; kolory i fonty marki są w bloku `:root` na początku pliku |
 | `public/404.html` | Strona „nie znaleziono” |
 | `public/_headers` | Nagłówki bezpieczeństwa i cache dla Cloudflare Pages |
@@ -50,4 +50,4 @@ Pliki w `public/assets/` są trzymane w pamięci podręcznej (przeglądarki i Cl
 
 ## Projekty
 
-Screenshoty telefonów pochodzą z materiałów do App Store w repozytoriach projektów (`apps/mobile/store/*/screenshots-ios/iphone/` w ChcePrawko, `mobile/store/screenshots-ios/iphone/` w Robimy Serwisy), przeskalowane do 600 px szerokości. Zrzuty stron www to `chceprawko.com` i `robimyserwisy.pl` w oknie 1440 px. Nowy projekt: skopiuj jeden z katalogów `public/projekty/`, dodaj kartę w sekcji `#projekty` w `index.html` i adres w `sitemap.xml`.
+Screenshoty telefonów pochodzą z materiałów do App Store w repozytoriach projektów (`apps/mobile/store/*/screenshots-ios/iphone/` w ChcePrawko, `mobile/store/screenshots-ios/iphone/` w Robimy Serwisy), przeskalowane do 600 px szerokości. Zrzuty stron www to `chceprawko.com` i `robimyserwisy.pl` w oknie 1440 px. TuZajęcia nie ma jeszcze materiałów do sklepów: zrzuty to lokalna wersja (`npm run dev` w repozytorium TuZajęcia), robione Playwrightem w oknie 390 px (telefon) i 1440 px (www) z podwójną gęstością. Akademia Kaseta to prawdziwa szkoła, a jej grupy i uczestnicy w lokalnych danych są zmyśleni, więc na zrzutach panelu jej nazwa i adres są zamienione na zmyśloną Pracownię Forma. Nowy projekt: skopiuj jeden z katalogów `public/projekty/`, dodaj kartę w sekcji `#projekty` w `index.html` i adres w `sitemap.xml`.
