@@ -842,28 +842,96 @@ h1 {
   text-align: center;
 }
 
-.next-project {
+/* Cross-links between project pages */
+.more-projects {
+  padding: 72px 0 88px;
+}
+
+.more-projects-head {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
-  align-items: center;
+  gap: 12px 24px;
+  align-items: baseline;
   justify-content: space-between;
-  padding: 32px 0;
+  margin-bottom: 28px;
 }
 
-.next-project p {
-  color: var(--text-muted);
+.more-projects-head h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
 }
 
-.next-project a {
-  font-family: var(--font-heading);
-  font-size: 1.625rem;
+.more-projects-head a {
+  font-weight: 600;
   text-decoration: none;
 }
 
-.next-project a:hover span {
-  display: inline-block;
+.mini-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mini-project {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 6px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mini-project:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.4);
+}
+
+.mini-project h3 {
+  margin-bottom: 10px;
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+}
+
+.mini-project h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* The heading link covers the whole card. */
+.mini-project h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.mini-project h3 a:focus-visible {
+  outline: none;
+}
+
+.mini-project:has(h3 a:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.mini-project > p:not(.project-kicker) {
+  flex: 1;
+  margin-bottom: 18px;
+  color: var(--text-muted);
+}
+
+.mini-project:hover .project-more span {
   transform: translateX(4px);
+}
+
+@media (max-width: 720px) {
+  .mini-projects {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mini-project {
+    padding: 26px;
+  }
 }
 
 /* Contact */
